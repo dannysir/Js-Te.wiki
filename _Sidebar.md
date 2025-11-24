@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki">♥️ JuGa ♥️</h1>
+<h1><a href="https://github.com/dannysir/Js-Te/wiki">👍 Js-Te</h1>
 
 <h1>📜 기술 블로그</h1>
     <ul>
